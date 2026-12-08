@@ -1,0 +1,13 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.OneLight1688/pay-gate-mcp",
+  "description": "Governed agent payments as a local MCP server: budgets, allowlists, human approval, hash-linked audit. Never touches funds or keys.",
+  "version": "0.1.0",
+  "remotes": {},
+  "repository": {
+    "url": "https://github.com/PayCensusLabs/pay-gate-mcp",
+    "source": "github"
+  },
+  "license": "MIT",
+  "publisher": { "name": "PayCensus Labs" }
+}

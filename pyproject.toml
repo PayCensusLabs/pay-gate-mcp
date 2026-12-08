@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pay-gate-mcp"
+version = "0.1.0"
+description = "Governed agent payments as a local MCP server: budgets, allowlists, human approval, hash-linked audit. Never touches funds or keys."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "PayCensus Labs" }]
+urls = { Homepage = "https://gate.paycensus.com" }
+classifiers = ["License :: OSI Approved :: MIT License"]
+
+[project.scripts]
+pay-gate-mcp = "paygate.server:main"
+
+[tool.setuptools]
+packages = ["paygate"]
