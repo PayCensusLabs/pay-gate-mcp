@@ -1,5 +1,7 @@
 # pay-gate-mcp
 
+<!-- mcp-name: io.github.OneLight1688/pay-gate-mcp -->
+
 **Governed agent payments as a local MCP server.** One config line, and your
 agent's spending gets budgets, allowlists, one-click human approval and a
 tamper-evident audit chain — with zero setup and zero accounts.

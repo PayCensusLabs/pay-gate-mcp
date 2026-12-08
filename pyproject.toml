@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "pay-gate-mcp"
-version = "0.1.0"
+version = "0.1.1"
 description = "Governed agent payments as a local MCP server: budgets, allowlists, human approval, hash-linked audit. Never touches funds or keys."
 readme = "README.md"
 requires-python = ">=3.8"
