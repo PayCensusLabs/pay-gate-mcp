@@ -33,8 +33,9 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import urlparse
 
 from . import gate_policy as gp
+from . import __version__
 
-SERVER_INFO = {"name": "pay-gate-mcp", "version": "0.1.0"}
+SERVER_INFO = {"name": "pay-gate-mcp", "version": __version__}
 PROTOCOL_VERSION = "2024-11-05"
 
 AGENT = os.environ.get("PAY_GATE_AGENT", "agent:local:default")
