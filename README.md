@@ -42,6 +42,54 @@ Add to your agent platform's MCP config (Claude Code, Cursor, …):
 That's it. On first run the server creates a conservative default policy in
 `~/.pay-gate/policy.json`.
 
+## Try it in 2 minutes — no wallet, no funds
+
+Not ready to hand an agent a wallet? See the gate decide with zero risk:
+
+```bash
+pay-gate demo
+```
+
+Five real policy evaluations run in a temp sandbox — auto-approved, pending
+(would open the localhost approval page), above the hard cap, rail not
+permitted, merchant not pinned — plus a hash-chain integrity check. Nothing
+touches your real policy, audit, wallet or network.
+
+Then wire it up with the guided setup:
+
+```bash
+pay-gate init
+```
+
+`init` walks through wallet → policy → MCP config → verification. Wallet
+choices:
+
+- **local** — generate a self-custody key on this machine (small float only;
+  needs `pip install 'pay-gate-mcp[wallet]'`); recovery material is printed
+  once and the key file is owner-only.
+- **existing** — point Gate at a wallet you already have; Gate never sees its
+  key.
+- **demo** — no wallet at all; decisions and audit work, payments do not.
+
+```bash
+pay-gate init --wallet demo --yes            # fastest trial
+pay-gate init --wallet local --yes --ack-backup
+pay-gate init --wallet existing --address 0x...
+pay-gate doctor                              # diagnose any time
+```
+
+Non-interactive flags: `--budget`, `--auto`, `--hard`, `--merchants
+"pin:api.onesource.io,trust:0.5"`, `--mcp-config PATH` (merge the entry into a
+specific config; a backup is written), `--write` (merge into the first detected
+config), `--policy-out PATH`. Defaults: `$100`/month budget, ≤`$0.10`
+auto-approve, `$50` hard cap, Trust Rank floor `0.5`.
+
+Wallet operations: `pay-gate wallet new | address | backup | rotate`.
+`rotate` is the recovery path: new key, same policy, audit chain records the
+rotation. If a local key is lost with no backup, the float is gone — that is
+what non-custodial means. The agent wallet is a capped float sub-wallet, never
+the treasury. See <https://gate.paycensus.com/wallets.html>.
+
 ## The 30-second tour
 
 1. Your agent calls `gate_propose_payment {resource, amountUsd, rail, payTo}`.

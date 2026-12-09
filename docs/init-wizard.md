@@ -1,9 +1,9 @@
 # pay-gate init — onboarding wizard specification (v0.1, draft)
 
-Status: **draft for review — not implemented.** This document specifies the guided
-onboarding flow that takes a team from "we want governed agent payments" to a
-working, policy-gated agent in one session, **without Gate ever holding keys or
-funds**.
+Status: **v0.1 implemented** (`pay-gate init`, `wallet`, `doctor`, `demo` —
+local / existing / demo wallet paths). Vendor connections (CDP / Turnkey /
+Privy) remain specified but not yet built. This document is the contract for
+both.
 
 Companion page (public explanation of the wallet model):
 <https://gate.paycensus.com/wallets.html>

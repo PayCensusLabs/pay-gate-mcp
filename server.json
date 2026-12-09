@@ -2,20 +2,22 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.OneLight1688/pay-gate-mcp",
   "description": "Governed agent payments as a local MCP server: budgets, approvals, audit. Never touches funds.",
-  "version": "0.1.1",
+  "version": "0.2.1",
   "websiteUrl": "https://gate.paycensus.com",
   "packages": [
     {
       "registryType": "pypi",
       "identifier": "pay-gate-mcp",
-      "version": "0.1.1",
+      "version": "0.2.1",
       "environmentRuntime": {
         "runtimeType": "python",
         "packageArguments": [],
         "runtimeArguments": [],
         "environmentVariables": []
       },
-      "transport": { "type": "stdio" }
+      "transport": {
+        "type": "stdio"
+      }
     }
   ],
   "repository": {
@@ -23,5 +25,7 @@
     "source": "github"
   },
   "license": "MIT",
-  "publisher": { "name": "PayCensus Labs" }
+  "publisher": {
+    "name": "PayCensus Labs"
+  }
 }
